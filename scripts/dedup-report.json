@@ -1,0 +1,268 @@
+{
+  "source_dir": "F:\\Transfer\\Inbox\\2026\\2026-11\\Photos",
+  "total_source_files": 15,
+  "kept_count": 8,
+  "dropped_count": 7,
+  "kept": [
+    {
+      "id": 1,
+      "slug": "memory-01",
+      "source": "IMG_3069.HEIC",
+      "sharpness": 507.85,
+      "full_file": "photos/memory-01.webp",
+      "tex_file": "photos/memory-01-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3069.HEIC"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "memory-02",
+      "source": "IMG_3070.HEIC",
+      "sharpness": 385.85,
+      "full_file": "photos/memory-02.webp",
+      "tex_file": "photos/memory-02-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3070.HEIC"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "memory-03",
+      "source": "IMG_3072.HEIC",
+      "sharpness": 2617.18,
+      "full_file": "photos/memory-03.webp",
+      "tex_file": "photos/memory-03-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3072.HEIC"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "memory-04",
+      "source": "IMG_3075.HEIC",
+      "sharpness": 3099.16,
+      "full_file": "photos/memory-04.webp",
+      "tex_file": "photos/memory-04-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3074.HEIC",
+        "IMG_3075.HEIC"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "memory-05",
+      "source": "IMG_3079.HEIC",
+      "sharpness": 1548.62,
+      "full_file": "photos/memory-05.webp",
+      "tex_file": "photos/memory-05-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3078.HEIC",
+        "IMG_3079.HEIC"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "memory-06",
+      "source": "IMG_3085.HEIC",
+      "sharpness": 1329.9,
+      "full_file": "photos/memory-06.webp",
+      "tex_file": "photos/memory-06-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3080.HEIC",
+        "IMG_3084.HEIC",
+        "IMG_3085.HEIC",
+        "IMG_3086.HEIC"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "memory-07",
+      "source": "IMG_3090.HEIC",
+      "sharpness": 976.0,
+      "full_file": "photos/memory-07.webp",
+      "tex_file": "photos/memory-07-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3090.HEIC"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "memory-08",
+      "source": "IMG_3094.HEIC",
+      "sharpness": 3454.67,
+      "full_file": "photos/memory-08.webp",
+      "tex_file": "photos/memory-08-tex.webp",
+      "full_size": [
+        900,
+        1200
+      ],
+      "tex_size": [
+        512,
+        683
+      ],
+      "aspect_ratio": 0.75,
+      "cluster_members": [
+        "IMG_3091.HEIC",
+        "IMG_3093.HEIC",
+        "IMG_3094.HEIC"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "source": "IMG_3074.HEIC",
+      "replaced_by": "IMG_3075.HEIC",
+      "sharpness": 3082.55
+    },
+    {
+      "source": "IMG_3078.HEIC",
+      "replaced_by": "IMG_3079.HEIC",
+      "sharpness": 1460.79
+    },
+    {
+      "source": "IMG_3080.HEIC",
+      "replaced_by": "IMG_3085.HEIC",
+      "sharpness": 1015.17
+    },
+    {
+      "source": "IMG_3084.HEIC",
+      "replaced_by": "IMG_3085.HEIC",
+      "sharpness": 1207.48
+    },
+    {
+      "source": "IMG_3086.HEIC",
+      "replaced_by": "IMG_3085.HEIC",
+      "sharpness": 1308.38
+    },
+    {
+      "source": "IMG_3091.HEIC",
+      "replaced_by": "IMG_3094.HEIC",
+      "sharpness": 3342.26
+    },
+    {
+      "source": "IMG_3093.HEIC",
+      "replaced_by": "IMG_3094.HEIC",
+      "sharpness": 3408.15
+    }
+  ],
+  "duplicate_links": [
+    {
+      "a": "IMG_3074.HEIC",
+      "b": "IMG_3075.HEIC",
+      "dhash_dist": 2,
+      "color_rmse": 0.0322
+    },
+    {
+      "a": "IMG_3078.HEIC",
+      "b": "IMG_3079.HEIC",
+      "dhash_dist": 2,
+      "color_rmse": 0.0672
+    },
+    {
+      "a": "IMG_3080.HEIC",
+      "b": "IMG_3084.HEIC",
+      "dhash_dist": 8,
+      "color_rmse": 0.1107
+    },
+    {
+      "a": "IMG_3084.HEIC",
+      "b": "IMG_3085.HEIC",
+      "dhash_dist": 3,
+      "color_rmse": 0.0809
+    },
+    {
+      "a": "IMG_3084.HEIC",
+      "b": "IMG_3086.HEIC",
+      "dhash_dist": 5,
+      "color_rmse": 0.1268
+    },
+    {
+      "a": "IMG_3085.HEIC",
+      "b": "IMG_3086.HEIC",
+      "dhash_dist": 4,
+      "color_rmse": 0.0761
+    },
+    {
+      "a": "IMG_3091.HEIC",
+      "b": "IMG_3093.HEIC",
+      "dhash_dist": 2,
+      "color_rmse": 0.0797
+    },
+    {
+      "a": "IMG_3091.HEIC",
+      "b": "IMG_3094.HEIC",
+      "dhash_dist": 1,
+      "color_rmse": 0.0768
+    },
+    {
+      "a": "IMG_3093.HEIC",
+      "b": "IMG_3094.HEIC",
+      "dhash_dist": 1,
+      "color_rmse": 0.0127
+    }
+  ]
+}

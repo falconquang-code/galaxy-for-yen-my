@@ -1,0 +1,19 @@
+{
+  "name": "galaxy-for-yen-my",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Thiên hà tình yêu 3D dành riêng cho Trịnh Yến My",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
